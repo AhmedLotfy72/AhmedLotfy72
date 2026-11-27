@@ -23,12 +23,10 @@ I turn requirements and client feedback into focused test scenarios, verify end-
 
 ## Selected project work
 
-- **Automotive e-commerce — Amjad Elwafaa:** Tested the customer website and admin dashboard across product discovery, cart, checkout, orders, pricing, discounts, coupons, and promotions.
-- **On-demand services — Estaned:** Tested mobile and admin workflows for price offers, instant requests, direct provider requests, acceptance/rejection, and in-app chat.
-- **Real-time auctions — Ghzayz:** QA experience covering auction flows, payment scenarios, and Firebase Cloud Messaging (FCM).
-- **Social platform:** Mobile QA across stories, chat and one-time media, posts and reposts, communities, and notifications. Client-specific details are intentionally omitted.
-
-See the [QA project portfolio](projects/README.md) for more context.
+- **[Amjad Elwafaa — Automotive e-commerce](projects/README.md#amjad-elwafaa--automotive-e-commerce):** Tested the customer website and admin dashboard across product discovery, cart, checkout, orders, pricing, discounts, coupons, and promotions.
+- **[Estaned — On-demand services](projects/README.md#estaned--on-demand-service-marketplace):** Tested mobile and admin workflows for price offers, instant requests, direct provider requests, acceptance/rejection, and in-app chat.
+- **[Ghzayz — Real-time auctions](projects/README.md#ghzayz--real-time-auction-platform):** QA experience covering auction flows, payment scenarios, and Firebase Cloud Messaging (FCM).
+- **[Social platform — Anonymized](projects/README.md#social-media-platform--anonymized):** Mobile QA across stories, chat and one-time media, posts and reposts, communities, and notifications. Client-specific details are intentionally omitted.
 
 ## Education
 
