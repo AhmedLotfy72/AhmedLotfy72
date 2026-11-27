@@ -1,30 +1,36 @@
-# Hi, I'm Ahmed Lotfy 👋
+# Ahmed Lotfy | Software Tester
 
-**Computer Engineering Graduate · Junior Software Tester · Egypt**
+**Junior QA Engineer · Manual & API Testing · Selenium (Foundational)**
 
-I focus on software quality through thoughtful manual testing, API testing, and clear bug reports. I'm building my automation skills with Selenium and Java.
+I help make software more reliable by checking how it behaves, exploring edge cases, and reporting defects clearly. My background is in Computer Engineering, and I’m focused on growing in **Software Quality Assurance**.
 
-## What I work with
+[LinkedIn](https://www.linkedin.com/in/ahmed-lotfy-8a366b219/) · [Email](mailto:Ahmed.lotfy2701@gmail.com)
 
-- **Testing:** Manual, exploratory, functional, and regression testing
-- **API testing:** Postman
-- **Test design:** Test cases, requirement analysis, and bug reporting
-- **Automation:** Selenium (foundational)
-- **Programming:** Java and C
+---
 
-## Selected projects
+## QA skills
 
-- **E-commerce web application** — automation testing
-- **Online shopping website** — automation testing
-- **Pet Store & Restful Booker** — API testing
+| Area | Skills |
+|---|---|
+| **Manual testing** | Functional, exploratory, and regression testing |
+| **Test analysis** | Requirement analysis, test case design, and scenario coverage |
+| **Defect reporting** | Clear bug reports with reproducible steps and expected results |
+| **API testing** | Postman |
+| **Test automation** | Selenium fundamentals |
+| **Programming** | Java, C |
+
+## Testing practice
+
+- **Pet Store & Restful Booker APIs** — API testing with Postman
+- **E-commerce web application** — automation testing practice
+- **Online shopping website** — automation testing practice
 - **E-commerce website** — test case design
-- **Net Banking project** — manual testing
+- **Net Banking project** — manual testing practice
 
-## A small C project
+## More from my GitHub
 
-[Patterns](https://github.com/AhmedLotfy72/Patterns) is a collection of C programs that print pyramid and rectangle patterns.
+- [C Patterns](https://github.com/AhmedLotfy72/Patterns) — console programs practicing loops, conditions, and formatted output
 
-## Contact
+---
 
-- Email: [Ahmed.lotfy2701@gmail.com](mailto:Ahmed.lotfy2701@gmail.com)
-- LinkedIn: [Ahmed Lotfy](https://www.linkedin.com/in/ahmed-lotfy-8a366b219/)
+**Computer Engineering Graduate · Based in Egypt · Open to QA opportunities**
